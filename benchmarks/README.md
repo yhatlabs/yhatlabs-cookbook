@@ -13,8 +13,7 @@ Notebooks to reproduce ChakraTS on GIFT-Eval and TIME are coming soon.
 Each notebook runs locally or in Colab. `MODE = "quick"` reruns a few tasks in minutes; `MODE = "full"` reruns the whole
 benchmark. ChakraTS needs an API key (`YHAT_API_KEY`). ChakraTS-OS-10M runs on your own machine with
 [yhatmodels](https://github.com/yhatlabs/yhatmodels); its full reruns on one NVIDIA H200 reproduced the submitted files
-exactly (fev-bench 45 min, GIFT-Eval 59 min, TIME 19 min), and on other hardware the results differ only slightly. During
-early access its weights are gated: request access on the model page, then sign in with `hf auth login`.
+exactly (fev-bench 45 min, GIFT-Eval 59 min, TIME 19 min), and on other hardware the results differ only slightly.
 
 Leaderboards: [fev-bench](https://huggingface.co/spaces/autogluon/fev-leaderboard) ·
 [GIFT-Eval](https://huggingface.co/spaces/Salesforce/GIFT-Eval) ·
